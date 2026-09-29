@@ -28,7 +28,7 @@
 - 🌱 I’m currently learning: **AI / Full Stack**
 - 🔭 I’m working on: **Some cool side projects**
 - 💬 Ask me about: **Java / Python / Git**
-- 📫 How to reach me: **zhanbochen210@foxmail.com**
+- 📫 How to reach me: **zhanboc2@illinois.edu**
 
 ---
 
