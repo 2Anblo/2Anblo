@@ -48,11 +48,4 @@
 
 ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=2Anblo&layout=compact&theme=tokyonight)
 
----
-
-## 🔥 Featured Projects
-
-- 🎵 [MusicLens](https://github.com/2Anblo/musiclens)  
-A modern AI music platform for music generation, audio analysis, and creative workflows. Built with Spring Boot, Vue 3, and FastAPI.
-
 
